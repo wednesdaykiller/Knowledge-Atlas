@@ -1,0 +1,1156 @@
+{
+  "nodes": [
+    {
+      "id": "ka001",
+      "name": "Python",
+      "category": "Python 程序设计",
+      "definition": "以可读性和通用性见长的编程语言。",
+      "note": "把一段实验拆成读取、处理、展示三个函数，再用小样本逐步核对输出。",
+      "mastery": "未学习",
+      "x": 333,
+      "y": 295
+    },
+    {
+      "id": "ka002",
+      "name": "数据类型",
+      "category": "Python 程序设计",
+      "definition": "决定对象可以参与哪些运算的类型信息。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 230,
+      "y": 251
+    },
+    {
+      "id": "ka003",
+      "name": "列表与切片",
+      "category": "Python 程序设计",
+      "definition": "列表是可变序列，切片按起点、终点和步长选取元素。",
+      "note": "试比较 a[1:3] 与 a[::-1]，注意前者不含下标 3。",
+      "mastery": "未学习",
+      "x": 280,
+      "y": 183
+    },
+    {
+      "id": "ka004",
+      "name": "函数",
+      "category": "Python 程序设计",
+      "definition": "接收参数并封装可复用逻辑的可调用对象。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 363,
+      "y": 206
+    },
+    {
+      "id": "ka005",
+      "name": "NumPy",
+      "category": "Python 程序设计",
+      "definition": "提供多维数组和向量化运算的 Python 库。",
+      "note": "用 shape 区分通道轴和时间轴，避免沿错误方向计算均值。",
+      "mastery": "未学习",
+      "x": 426,
+      "y": 252
+    },
+    {
+      "id": "ka006",
+      "name": "Jupyter Notebook",
+      "category": "Python 程序设计",
+      "definition": "在同一文档里组织代码、文本与计算结果的交互式环境。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 229,
+      "y": 342
+    },
+    {
+      "id": "ka007",
+      "name": "PyTorch",
+      "category": "Python 程序设计",
+      "definition": "支持张量运算和自动微分的机器学习框架。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 425,
+      "y": 363
+    },
+    {
+      "id": "ka008",
+      "name": "人工智能",
+      "category": "人工智能",
+      "definition": "研究如何让计算系统完成推理、学习与决策等任务的领域。",
+      "note": "比较规则推理与数据驱动学习。哪些任务可以直接写出规则，哪些需要从样本中学习？",
+      "mastery": "未学习",
+      "x": 522,
+      "y": 308
+    },
+    {
+      "id": "ka009",
+      "name": "知识表示",
+      "category": "人工智能",
+      "definition": "用符号、向量或图结构描述实体及关系。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 454,
+      "y": 172
+    },
+    {
+      "id": "ka010",
+      "name": "知识图谱",
+      "category": "人工智能",
+      "definition": "以实体作为节点，以有类型的关系作为边的知识表示。",
+      "note": "本项目把“深度学习 → 使用框架 → PyTorch”保存为有向关系。",
+      "mastery": "未学习",
+      "x": 391,
+      "y": 101
+    },
+    {
+      "id": "ka011",
+      "name": "搜索算法",
+      "category": "人工智能",
+      "definition": "在状态空间中寻找满足条件的路径或解。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 530,
+      "y": 213
+    },
+    {
+      "id": "ka012",
+      "name": "自然语言处理",
+      "category": "人工智能",
+      "definition": "用计算方法分析、理解或生成人类语言。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 462,
+      "y": 424
+    },
+    {
+      "id": "ka013",
+      "name": "机器学习",
+      "category": "机器学习",
+      "definition": "从训练样本中学习规律，并在新样本上评价泛化能力的方法集合。",
+      "note": "先划分训练集和测试集，再拟合标准化参数。用测试集调参会高估泛化能力。",
+      "mastery": "未学习",
+      "x": 682,
+      "y": 270
+    },
+    {
+      "id": "ka014",
+      "name": "监督学习",
+      "category": "机器学习",
+      "definition": "利用带目标标签的样本学习从输入到输出的映射。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 621,
+      "y": 173
+    },
+    {
+      "id": "ka015",
+      "name": "分类",
+      "category": "机器学习",
+      "definition": "把输入映射到离散类别的预测任务。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 697,
+      "y": 117
+    },
+    {
+      "id": "ka016",
+      "name": "特征提取",
+      "category": "机器学习",
+      "definition": "把原始数据变换为能表达任务相关信息的表示。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 765,
+      "y": 200
+    },
+    {
+      "id": "ka017",
+      "name": "交叉验证",
+      "category": "机器学习",
+      "definition": "轮换训练与验证子集来估计模型表现的评估方法。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 783,
+      "y": 310
+    },
+    {
+      "id": "ka018",
+      "name": "过拟合",
+      "category": "机器学习",
+      "definition": "模型记住了训练数据中的偶然规律，导致泛化表现变差。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 578,
+      "y": 362
+    },
+    {
+      "id": "ka019",
+      "name": "深度学习",
+      "category": "深度学习",
+      "definition": "通过多层可训练变换逐步学习特征表示的机器学习方法。",
+      "note": "用反向传播计算梯度，再让优化器更新参数。两步的作用不同。",
+      "mastery": "未学习",
+      "x": 658,
+      "y": 423
+    },
+    {
+      "id": "ka020",
+      "name": "神经网络",
+      "category": "深度学习",
+      "definition": "由多个相互连接的计算单元组成的参数化模型。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 751,
+      "y": 404
+    },
+    {
+      "id": "ka021",
+      "name": "反向传播",
+      "category": "深度学习",
+      "definition": "按链式法则从损失向前层逐步计算梯度的算法。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 557,
+      "y": 487
+    },
+    {
+      "id": "ka022",
+      "name": "CNN",
+      "category": "深度学习",
+      "definition": "利用局部连接和卷积核权重共享处理网格数据的神经网络。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 754,
+      "y": 487
+    },
+    {
+      "id": "ka023",
+      "name": "Transformer",
+      "category": "深度学习",
+      "definition": "依靠注意力机制在序列位置之间交换信息的网络架构。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 602,
+      "y": 548
+    },
+    {
+      "id": "ka024",
+      "name": "计算机视觉",
+      "category": "计算机视觉",
+      "definition": "从图像和视频中提取结构、对象及场景信息的研究领域。",
+      "note": "图像分类只需给出类别，目标检测还需要指出对象的位置。",
+      "mastery": "未学习",
+      "x": 932,
+      "y": 473
+    },
+    {
+      "id": "ka025",
+      "name": "图像分类",
+      "category": "计算机视觉",
+      "definition": "为图像预测一个或多个类别的任务。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 838,
+      "y": 439
+    },
+    {
+      "id": "ka026",
+      "name": "目标检测",
+      "category": "计算机视觉",
+      "definition": "定位图像中的目标并预测其类别。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 1027,
+      "y": 420
+    },
+    {
+      "id": "ka027",
+      "name": "语义分割",
+      "category": "计算机视觉",
+      "definition": "为图像中的每个像素分配语义类别。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 1028,
+      "y": 529
+    },
+    {
+      "id": "ka028",
+      "name": "数据增强",
+      "category": "计算机视觉",
+      "definition": "通过保持标签含义的变换扩充训练样本。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 902,
+      "y": 557
+    },
+    {
+      "id": "ka029",
+      "name": "脑机接口",
+      "category": "脑机接口",
+      "definition": "将脑活动中的信息转换为外部设备控制或反馈信号的系统。",
+      "note": "运动想象分类实验要区分同一被试内验证与跨被试验证。",
+      "mastery": "未学习",
+      "x": 893,
+      "y": 302
+    },
+    {
+      "id": "ka030",
+      "name": "运动想象",
+      "category": "脑机接口",
+      "definition": "在不实际执行动作时进行动作的心理模拟。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 988,
+      "y": 336
+    },
+    {
+      "id": "ka031",
+      "name": "跨被试泛化",
+      "category": "脑机接口",
+      "definition": "模型在训练阶段未见过的被试上保持性能的能力。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 882,
+      "y": 375
+    },
+    {
+      "id": "ka032",
+      "name": "信号解码",
+      "category": "脑机接口",
+      "definition": "从测量信号中推断任务状态或意图的过程。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 829,
+      "y": 239
+    },
+    {
+      "id": "ka033",
+      "name": "神经科学",
+      "category": "神经科学",
+      "definition": "研究神经系统的结构、活动与行为关系的学科。",
+      "note": "从神经元、局部神经回路到宏观信号，注意观察尺度的区别。",
+      "mastery": "未学习",
+      "x": 800,
+      "y": 83
+    },
+    {
+      "id": "ka034",
+      "name": "神经元",
+      "category": "神经科学",
+      "definition": "接收、整合并传递信息的神经细胞。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 718,
+      "y": 23
+    },
+    {
+      "id": "ka035",
+      "name": "突触",
+      "category": "神经科学",
+      "definition": "神经元之间或神经元与效应细胞之间传递信息的连接结构。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 853,
+      "y": 6
+    },
+    {
+      "id": "ka036",
+      "name": "运动皮层",
+      "category": "神经科学",
+      "definition": "参与运动计划与执行的皮层区域。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 887,
+      "y": 120
+    },
+    {
+      "id": "ka037",
+      "name": "EEG",
+      "category": "EEG 信号处理",
+      "definition": "脑电图记录头皮等位置随时间变化的电位差。",
+      "note": "先检查采样率、参考电极与伪迹，再选择滤波范围并分析频谱。",
+      "mastery": "未学习",
+      "x": 1003,
+      "y": 192
+    },
+    {
+      "id": "ka038",
+      "name": "带通滤波",
+      "category": "EEG 信号处理",
+      "definition": "保留指定频段并衰减其他频率成分的处理方法。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 1047,
+      "y": 97
+    },
+    {
+      "id": "ka039",
+      "name": "功率谱密度",
+      "category": "EEG 信号处理",
+      "definition": "描述信号功率在频率轴上分布的量。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 1095,
+      "y": 235
+    },
+    {
+      "id": "ka040",
+      "name": "数字信号处理",
+      "category": "EEG 信号处理",
+      "definition": "用数值运算分析或变换离散信号的方法。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 965,
+      "y": 49
+    },
+    {
+      "id": "ka041",
+      "name": "伪迹",
+      "category": "EEG 信号处理",
+      "definition": "眼动、肌肉活动等带来的非目标信号成分。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 954,
+      "y": 252
+    },
+    {
+      "id": "ka042",
+      "name": "Few-shot Learning",
+      "category": "Few-shot Learning",
+      "definition": "在新任务中仅凭少量标注样本进行学习或适应的设定。",
+      "note": "5-way 1-shot 表示支持集有五个类别，每类一个标注样本。查询集用于评价。",
+      "mastery": "未学习",
+      "x": 778,
+      "y": 604
+    },
+    {
+      "id": "ka043",
+      "name": "支持集",
+      "category": "Few-shot Learning",
+      "definition": "提供少量标注例子以供模型适应任务的样本集。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 675,
+      "y": 657
+    },
+    {
+      "id": "ka044",
+      "name": "原型网络",
+      "category": "Few-shot Learning",
+      "definition": "按类别计算嵌入均值，并据与原型的距离进行分类的模型。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 868,
+      "y": 671
+    },
+    {
+      "id": "ka045",
+      "name": "查询集",
+      "category": "Few-shot Learning",
+      "definition": "用于检验模型对当前任务预测能力的样本集。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 967,
+      "y": 627
+    },
+    {
+      "id": "ka046",
+      "name": "工商管理",
+      "category": "工商管理",
+      "definition": "协调组织资源、人员与经营活动以实现组织目标的学科。",
+      "note": "分析企业案例时，同时记录外部竞争条件和内部执行约束。",
+      "mastery": "未学习",
+      "x": 164,
+      "y": 476
+    },
+    {
+      "id": "ka047",
+      "name": "组织管理",
+      "category": "工商管理",
+      "definition": "通过分工与协作协调人员和资源的管理活动。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 78,
+      "y": 415
+    },
+    {
+      "id": "ka048",
+      "name": "市场营销",
+      "category": "工商管理",
+      "definition": "识别顾客需求并创造、传播与交付价值的活动。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 37,
+      "y": 527
+    },
+    {
+      "id": "ka049",
+      "name": "运营管理",
+      "category": "工商管理",
+      "definition": "设计和改进产品或服务交付流程的管理活动。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 144,
+      "y": 576
+    },
+    {
+      "id": "ka050",
+      "name": "战略管理",
+      "category": "战略管理",
+      "definition": "分析外部环境与内部能力，并据此选择和执行长期战略的过程。",
+      "note": "情景规划可用于检验同一战略在不同市场假设下是否稳健。",
+      "mastery": "未学习",
+      "x": 317,
+      "y": 524
+    },
+    {
+      "id": "ka051",
+      "name": "竞争优势",
+      "category": "战略管理",
+      "definition": "使企业能持续创造相对更高价值的能力或资源组合。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 275,
+      "y": 626
+    },
+    {
+      "id": "ka052",
+      "name": "情景规划",
+      "category": "战略管理",
+      "definition": "构建多个可能的未来情景以检验战略选择的方法。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 356,
+      "y": 439
+    },
+    {
+      "id": "ka053",
+      "name": "SWOT 分析",
+      "category": "战略管理",
+      "definition": "将内部优势与劣势、外部机会与威胁对照的分析方法。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 224,
+      "y": 420
+    },
+    {
+      "id": "ka054",
+      "name": "政治学",
+      "category": "政治学",
+      "definition": "研究权力、制度与政治行为的社会科学。",
+      "note": "比较公共政策时，区分政策文本、实施过程和最终效果。",
+      "mastery": "未学习",
+      "x": 113,
+      "y": 268
+    },
+    {
+      "id": "ka055",
+      "name": "公共政策",
+      "category": "政治学",
+      "definition": "公共机构为处理公共问题而形成的行动方案。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 27,
+      "y": 328
+    },
+    {
+      "id": "ka056",
+      "name": "政治制度",
+      "category": "政治学",
+      "definition": "规范政治权力分配与运行的规则体系。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 41,
+      "y": 187
+    },
+    {
+      "id": "ka057",
+      "name": "比较政治",
+      "category": "政治学",
+      "definition": "通过跨案例比较解释政治现象的研究领域。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 148,
+      "y": 170
+    },
+    {
+      "id": "ka058",
+      "name": "历史学",
+      "category": "历史学",
+      "definition": "利用史料重建和解释过去的人类活动的学科。",
+      "note": "对照不同来源的记录，区分材料产生的年代和材料所叙述的年代。",
+      "mastery": "未学习",
+      "x": 207,
+      "y": 76
+    },
+    {
+      "id": "ka059",
+      "name": "史料批判",
+      "category": "历史学",
+      "definition": "审查史料来源、形成背景与可信程度的方法。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 91,
+      "y": 68
+    },
+    {
+      "id": "ka060",
+      "name": "古代历史",
+      "category": "历史学",
+      "definition": "研究古代社会的制度、经济与文化变迁。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 280,
+      "y": 11
+    },
+    {
+      "id": "ka061",
+      "name": "口述史",
+      "category": "历史学",
+      "definition": "通过访谈记录和分析亲历者叙述的研究方法。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 327,
+      "y": 103
+    },
+    {
+      "id": "ka062",
+      "name": "英语学习",
+      "category": "英语学习",
+      "definition": "通过听说读写训练提升英语理解和表达能力的过程。",
+      "note": "阅读论文时，把术语放回原句，写出释义，再用自己的例子复述。",
+      "mastery": "未学习",
+      "x": 456,
+      "y": 580
+    },
+    {
+      "id": "ka063",
+      "name": "学术阅读",
+      "category": "英语学习",
+      "definition": "围绕研究问题、证据和结论阅读学术文献的技能。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 385,
+      "y": 664
+    },
+    {
+      "id": "ka064",
+      "name": "间隔复习",
+      "category": "英语学习",
+      "definition": "在分散的时间点反复提取和回顾知识的学习策略。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 515,
+      "y": 668
+    },
+    {
+      "id": "ka065",
+      "name": "语境推断",
+      "category": "英语学习",
+      "definition": "根据上下文、词形和句法判断词义的策略。",
+      "note": "",
+      "mastery": "未学习",
+      "x": 446,
+      "y": 503
+    }
+  ],
+  "edges": [
+    {
+      "source": "ka001",
+      "target": "ka002",
+      "label": "提供内置"
+    },
+    {
+      "source": "ka001",
+      "target": "ka003",
+      "label": "包含语法"
+    },
+    {
+      "source": "ka001",
+      "target": "ka004",
+      "label": "使用"
+    },
+    {
+      "source": "ka001",
+      "target": "ka005",
+      "label": "可配合"
+    },
+    {
+      "source": "ka001",
+      "target": "ka006",
+      "label": "可在其中运行"
+    },
+    {
+      "source": "ka001",
+      "target": "ka007",
+      "label": "可配合"
+    },
+    {
+      "source": "ka008",
+      "target": "ka009",
+      "label": "研究"
+    },
+    {
+      "source": "ka008",
+      "target": "ka010",
+      "label": "使用"
+    },
+    {
+      "source": "ka008",
+      "target": "ka011",
+      "label": "采用"
+    },
+    {
+      "source": "ka008",
+      "target": "ka012",
+      "label": "包含"
+    },
+    {
+      "source": "ka013",
+      "target": "ka014",
+      "label": "包含"
+    },
+    {
+      "source": "ka013",
+      "target": "ka015",
+      "label": "可用于"
+    },
+    {
+      "source": "ka013",
+      "target": "ka016",
+      "label": "常需"
+    },
+    {
+      "source": "ka013",
+      "target": "ka017",
+      "label": "采用评估方法"
+    },
+    {
+      "source": "ka013",
+      "target": "ka018",
+      "label": "需防范"
+    },
+    {
+      "source": "ka019",
+      "target": "ka020",
+      "label": "基于"
+    },
+    {
+      "source": "ka019",
+      "target": "ka021",
+      "label": "借助"
+    },
+    {
+      "source": "ka019",
+      "target": "ka022",
+      "label": "包括架构"
+    },
+    {
+      "source": "ka019",
+      "target": "ka023",
+      "label": "包括架构"
+    },
+    {
+      "source": "ka024",
+      "target": "ka025",
+      "label": "包含任务"
+    },
+    {
+      "source": "ka024",
+      "target": "ka026",
+      "label": "包含任务"
+    },
+    {
+      "source": "ka024",
+      "target": "ka027",
+      "label": "包含任务"
+    },
+    {
+      "source": "ka024",
+      "target": "ka028",
+      "label": "可使用"
+    },
+    {
+      "source": "ka029",
+      "target": "ka030",
+      "label": "可基于"
+    },
+    {
+      "source": "ka029",
+      "target": "ka031",
+      "label": "面临挑战"
+    },
+    {
+      "source": "ka029",
+      "target": "ka032",
+      "label": "需要"
+    },
+    {
+      "source": "ka033",
+      "target": "ka034",
+      "label": "研究"
+    },
+    {
+      "source": "ka033",
+      "target": "ka035",
+      "label": "研究"
+    },
+    {
+      "source": "ka033",
+      "target": "ka036",
+      "label": "研究"
+    },
+    {
+      "source": "ka037",
+      "target": "ka038",
+      "label": "常用预处理"
+    },
+    {
+      "source": "ka037",
+      "target": "ka039",
+      "label": "常用分析"
+    },
+    {
+      "source": "ka037",
+      "target": "ka040",
+      "label": "处理依赖"
+    },
+    {
+      "source": "ka037",
+      "target": "ka041",
+      "label": "需识别"
+    },
+    {
+      "source": "ka042",
+      "target": "ka043",
+      "label": "利用"
+    },
+    {
+      "source": "ka042",
+      "target": "ka044",
+      "label": "代表方法"
+    },
+    {
+      "source": "ka042",
+      "target": "ka045",
+      "label": "使用"
+    },
+    {
+      "source": "ka046",
+      "target": "ka047",
+      "label": "包含"
+    },
+    {
+      "source": "ka046",
+      "target": "ka048",
+      "label": "包含"
+    },
+    {
+      "source": "ka046",
+      "target": "ka049",
+      "label": "包含"
+    },
+    {
+      "source": "ka050",
+      "target": "ka051",
+      "label": "追求"
+    },
+    {
+      "source": "ka050",
+      "target": "ka052",
+      "label": "可采用"
+    },
+    {
+      "source": "ka050",
+      "target": "ka053",
+      "label": "可采用"
+    },
+    {
+      "source": "ka054",
+      "target": "ka055",
+      "label": "研究"
+    },
+    {
+      "source": "ka054",
+      "target": "ka056",
+      "label": "研究"
+    },
+    {
+      "source": "ka054",
+      "target": "ka057",
+      "label": "包含"
+    },
+    {
+      "source": "ka058",
+      "target": "ka059",
+      "label": "采用"
+    },
+    {
+      "source": "ka058",
+      "target": "ka060",
+      "label": "涵盖"
+    },
+    {
+      "source": "ka058",
+      "target": "ka061",
+      "label": "采用"
+    },
+    {
+      "source": "ka062",
+      "target": "ka063",
+      "label": "包含技能"
+    },
+    {
+      "source": "ka062",
+      "target": "ka064",
+      "label": "可采用"
+    },
+    {
+      "source": "ka062",
+      "target": "ka065",
+      "label": "可采用"
+    },
+    {
+      "source": "ka001",
+      "target": "ka008",
+      "label": "支持"
+    },
+    {
+      "source": "ka001",
+      "target": "ka040",
+      "label": "可用于"
+    },
+    {
+      "source": "ka003",
+      "target": "ka002",
+      "label": "示例属于"
+    },
+    {
+      "source": "ka005",
+      "target": "ka016",
+      "label": "可用于"
+    },
+    {
+      "source": "ka007",
+      "target": "ka020",
+      "label": "提供张量运算以支持"
+    },
+    {
+      "source": "ka019",
+      "target": "ka007",
+      "label": "使用框架"
+    },
+    {
+      "source": "ka008",
+      "target": "ka013",
+      "label": "包含"
+    },
+    {
+      "source": "ka008",
+      "target": "ka024",
+      "label": "包含"
+    },
+    {
+      "source": "ka013",
+      "target": "ka019",
+      "label": "包含"
+    },
+    {
+      "source": "ka014",
+      "target": "ka015",
+      "label": "可解决"
+    },
+    {
+      "source": "ka010",
+      "target": "ka009",
+      "label": "属于"
+    },
+    {
+      "source": "ka011",
+      "target": "ka010",
+      "label": "可遍历"
+    },
+    {
+      "source": "ka023",
+      "target": "ka012",
+      "label": "应用于"
+    },
+    {
+      "source": "ka022",
+      "target": "ka020",
+      "label": "属于"
+    },
+    {
+      "source": "ka021",
+      "target": "ka020",
+      "label": "训练"
+    },
+    {
+      "source": "ka022",
+      "target": "ka025",
+      "label": "应用于"
+    },
+    {
+      "source": "ka025",
+      "target": "ka015",
+      "label": "属于"
+    },
+    {
+      "source": "ka028",
+      "target": "ka018",
+      "label": "可缓解"
+    },
+    {
+      "source": "ka017",
+      "target": "ka018",
+      "label": "有助于识别"
+    },
+    {
+      "source": "ka029",
+      "target": "ka037",
+      "label": "可采集"
+    },
+    {
+      "source": "ka030",
+      "target": "ka036",
+      "label": "涉及"
+    },
+    {
+      "source": "ka037",
+      "target": "ka036",
+      "label": "可反映"
+    },
+    {
+      "source": "ka032",
+      "target": "ka013",
+      "label": "可使用"
+    },
+    {
+      "source": "ka032",
+      "target": "ka016",
+      "label": "常需"
+    },
+    {
+      "source": "ka017",
+      "target": "ka031",
+      "label": "可按被试分组评估"
+    },
+    {
+      "source": "ka035",
+      "target": "ka034",
+      "label": "连接"
+    },
+    {
+      "source": "ka033",
+      "target": "ka029",
+      "label": "提供理论基础给"
+    },
+    {
+      "source": "ka039",
+      "target": "ka016",
+      "label": "可用于"
+    },
+    {
+      "source": "ka040",
+      "target": "ka038",
+      "label": "包含"
+    },
+    {
+      "source": "ka042",
+      "target": "ka013",
+      "label": "属于"
+    },
+    {
+      "source": "ka042",
+      "target": "ka025",
+      "label": "可用于"
+    },
+    {
+      "source": "ka044",
+      "target": "ka043",
+      "label": "从中计算类别原型"
+    },
+    {
+      "source": "ka044",
+      "target": "ka045",
+      "label": "预测"
+    },
+    {
+      "source": "ka044",
+      "target": "ka022",
+      "label": "可使用编码器"
+    },
+    {
+      "source": "ka046",
+      "target": "ka050",
+      "label": "包含"
+    },
+    {
+      "source": "ka047",
+      "target": "ka050",
+      "label": "影响战略执行"
+    },
+    {
+      "source": "ka048",
+      "target": "ka051",
+      "label": "有助于建立"
+    },
+    {
+      "source": "ka052",
+      "target": "ka055",
+      "label": "可用于"
+    },
+    {
+      "source": "ka054",
+      "target": "ka058",
+      "label": "借鉴"
+    },
+    {
+      "source": "ka057",
+      "target": "ka056",
+      "label": "比较"
+    },
+    {
+      "source": "ka061",
+      "target": "ka059",
+      "label": "需要"
+    },
+    {
+      "source": "ka063",
+      "target": "ka065",
+      "label": "使用"
+    },
+    {
+      "source": "ka012",
+      "target": "ka062",
+      "label": "可辅助"
+    },
+    {
+      "source": "ka012",
+      "target": "ka061",
+      "label": "可辅助访谈整理"
+    },
+    {
+      "source": "ka002",
+      "target": "ka004",
+      "label": "约束"
+    },
+    {
+      "source": "ka050",
+      "target": "ka001",
+      "label": "可借助数据分析工具"
+    },
+    {
+      "source": "ka010",
+      "target": "ka058",
+      "label": "可组织史料用于"
+    },
+    {
+      "source": "ka063",
+      "target": "ka050",
+      "label": "有助于研究"
+    },
+    {
+      "source": "ka058",
+      "target": "ka056",
+      "label": "考察演变"
+    }
+  ]
+}

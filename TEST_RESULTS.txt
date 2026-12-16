@@ -1,0 +1,35 @@
+Knowledge Atlas V1.1  |  2026-12-16  |  macOS ARM64  |  Python 3.12.7
+Python / python3 -B -m unittest -v
+test_bad_import_no_write (test_atlas.LocalHTTP.test_bad_import_no_write) ... ok
+test_conflict_and_origin (test_atlas.LocalHTTP.test_conflict_and_origin) ... ok
+test_corrupt_data_preserved (test_atlas.LocalHTTP.test_corrupt_data_preserved) ... ok
+test_crud (test_atlas.LocalHTTP.test_crud) ... ok
+test_duplicate_id_bypass_regression (test_atlas.LocalHTTP.test_duplicate_id_bypass_regression) ... ok
+test_preview_restore_backups (test_atlas.LocalHTTP.test_preview_restore_backups) ... ok
+test_cross_subject_wikilinks (test_atlas.Rules.test_cross_subject_wikilinks) ... ok
+test_empty_and_code_only (test_atlas.Rules.test_empty_and_code_only) ... ok
+test_invalid_graph (test_atlas.Rules.test_invalid_graph) ... ok
+test_isolated_and_parallel_edges (test_atlas.Rules.test_isolated_and_parallel_edges) ... ok
+test_legacy_data (test_atlas.Rules.test_legacy_data) ... ok
+test_limits (test_atlas.Rules.test_limits) ... ok
+test_markdown_links_and_fences (test_atlas.Rules.test_markdown_links_and_fences) ... ok
+test_notebook_idempotent (test_atlas.Rules.test_notebook_idempotent) ... ok
+test_optional_model (test_atlas.Rules.test_optional_model) ... ok
+test_seed_counts_and_connectivity (test_atlas.Rules.test_seed_counts_and_connectivity) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.569s
+
+OK
+
+Chrome / ATLAS_CAPTURE=1 node browser_test.cjs
+Chrome 159.0.8154.59
+PASS 全局图 65 / 100
+PASS 详情、一跳与两跳切换
+PASS 统计、学科筛选、跨学科笔记搜索、掌握度持久化
+PASS 缩放、平移、适应画布、节点拖动后刷新
+PASS 知识点与关系增删改
+PASS Notebook 重复导入、Markdown、JSON 下载与完整恢复
+PASS 窄屏筛选与详情、无未捕获页面错误
+
+本机模型测试使用模拟 HTTP 响应，没有进行真实模型推理。
